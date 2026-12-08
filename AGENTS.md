@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep this prototype entirely browser-only with ephemeral React state; consultation data must never be transmitted or persisted.
+- Keep the requested scrolling experience on the index route, with section components sharing a bilingual text context so calculator and form summaries translate together.
+- Keep pricing and validation in the pure planning module with concrete tests so displayed estimates and handoff summaries use the same rules.
+- Serve generated architecture through asset pointer imports so image binaries stay outside the repository.
